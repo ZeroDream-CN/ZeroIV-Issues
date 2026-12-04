@@ -1,0 +1,42 @@
+name: ❓ 使用咨询 / Question & Help
+description: 关于安装、密钥配置、Gen9 布局、MCP 连接等使用问题 / Ask questions about setup, keys, Gen9 layout, MCP, or usage
+title: "[Question]: "
+labels:
+  - question
+body:
+  - type: markdown
+    attributes:
+      value: |
+        常见问题提示 / Quick Tips:
+        - **无法修改或导入按钮为灰色**：软件默认为只读模式，请先点亮顶栏的 **编辑模式**。
+        - **提示无密钥 / 打不开加密 RPF**：请在 **设置 → 加密密钥** 中选择含 `gtav_aes_key.dat` 的目录，或选择 `GTA5.exe` / `GTA5_Enhanced.exe` 自动提取。
+        - **Enhanced / Gen9 资源异常**：请在设置中开启 **Gen9 / Enhanced 资源布局** 后重新打开目录。
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 问题分类 / Category
+      options:
+        - 安装与运行环境 / Installation & Environment
+        - 加密密钥配置 / Encryption Keys
+        - 贴图 / 模型 / 音频 / XML 操作 / Assets & Editing
+        - Gen9 / GTA V Enhanced 适配 / Gen9 & Enhanced Support
+        - MCP 服务器配置 / MCP Server Setup
+        - ZeroIV-Loader 联动 / ZeroIV-Loader Integration
+        - 其他 / Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: question
+    attributes:
+      label: 问题详情 / Question Details
+      description: 请详细描述你遇到的疑问及已尝试过的操作 / Describe your question and what you have already tried
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: 运行环境 / Environment
+      placeholder: "例如 / e.g. ZeroIV 0.1.9, Windows 11 x64, GTA V Enhanced"

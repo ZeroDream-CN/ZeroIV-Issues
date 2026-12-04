@@ -1,0 +1,110 @@
+name: 🐛 Bug 报告 / Bug Report
+description: 报告程序崩溃、界面异常、功能错误或性能问题 / Report a crash, UI glitch, functional error, or performance issue
+title: "[Bug]: "
+labels:
+  - bug
+  - triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请先搜索是否已有相同 Issue。
+        **请勿上传游戏原始文件或密钥文件（如 `gtav_aes_key.dat`）。**
+
+        Thank you for reporting! Please search existing issues first.
+        **Do NOT upload copyrighted game files or key files (such as `gtav_aes_key.dat`).**
+
+  - type: input
+    id: version
+    attributes:
+      label: ZeroIV 版本 / ZeroIV Version
+      description: 可在软件「关于」页面查看版本号 / Found in the "About" dialog
+      placeholder: "例如 / e.g. 0.1.9"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: 操作系统 / Operating System
+      options:
+        - Windows 11 x64
+        - Windows 10 x64
+        - Linux (deb / rpm)
+        - Linux (tar.gz 便携版 / Portable)
+        - Linux (Wine / Proton)
+        - 其他 / Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: gta_edition
+    attributes:
+      label: GTA V 版本 / GTA V Edition
+      options:
+        - 不涉及 / Not applicable
+        - GTA V Legacy (传承版)
+        - GTA V Enhanced (增强版 / Gen9)
+        - 两者皆有 / Both
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: 涉及模块 / Affected Component
+      options:
+        - RPF 归档浏览与编辑 / RPF Explorer & Archive Editing
+        - 贴图浏览器与编辑 (.ytd) / Texture Browser & Editor
+        - 3D 模型预览与转换 (.ydr/.ydd/.yft) / 3D Model Viewer & Converter
+        - 音频容器 (.awc) / Audio Container Browser
+        - XML / Meta / 文本 / Hex 编辑器 / XML, Meta, Text & Hex Editor
+        - 加密密钥与游戏检测 / Encryption Keys & Game Detection
+        - ASI 加载器集成与调试控制台 / Mod Loader & Debug Console
+        - MCP 服务器 / MCP Server
+        - 界面、主题、多语言或拖放 / UI, Themes, Localization & Drag-and-drop
+        - 安装、更新或启动失败 / Installer, Updater & Startup
+        - 其他 / Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述 / Description
+      description: 清晰描述遇到了什么问题 / Clearly describe what went wrong
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to Reproduce
+      description: 请列出触发该问题的具体操作步骤 / List the exact steps to reproduce the issue
+      placeholder: |
+        1. 打开 ... / Open ...
+        2. 开启编辑模式并点击 ... / Enable Edit Mode and click ...
+        3. 出现错误 ... / Observe error ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期行为 / Expected Behavior
+      description: 你原本期望软件如何表现？ / What did you expect to happen?
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志与截图 / Logs & Screenshots
+      description: 可粘贴调试控制台输出或报错信息，也可直接将截图拖入此处 / Paste Debug Console output or error messages, or drag and drop screenshots here
+      render: text
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: 提交前确认 / Pre-submission Checklist
+      options:
+        - label: 我已搜索现有 Issues，确认没有重复提交 / I have searched existing issues to avoid duplicates
+          required: true
+        - label: 我确认未在附件或日志中包含游戏原始文件或密钥文件 (gtav_aes_key.dat) / I confirm no copyrighted game files or key files (gtav_aes_key.dat) are attached
+          required: true

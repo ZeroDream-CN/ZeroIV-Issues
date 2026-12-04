@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🌐 ZeroIV 官方网站 / Official Website
+    url: https://zeroiv.org
+    about: 查看介绍、更新日志与下载最新版本 / View documentation, changelog, and latest downloads.
+  - name: ⬇️ ZeroIV 下载页 / Download Page
+    url: https://zeroiv.org/download
+    about: 获取 Windows 与 Linux 最新安装包 / Get the latest Windows and Linux releases.
+  - name: 🔌 ZeroIV-Loader (ZeroIV.asi) Issues
+    url: https://github.com/ZeroDream-CN/ZeroIV-Loader/issues
+    about: 如果问题发生在游戏内加载器 ZeroIV.asi，请前往 ZeroIV-Loader 仓库提交 / Report in-game loader (ZeroIV.asi) issues in the ZeroIV-Loader repository.

@@ -1,0 +1,92 @@
+name: 📦 资源与归档兼容性 / Asset & RPF Compatibility
+description: 报告特定 RPF 归档或游戏资源（贴图/模型/音频/XML）解析、预览或写回异常 / Report parsing, preview, or round-trip issues with specific RPF archives or assets
+title: "[Compat]: "
+labels:
+  - compatibility
+  - triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        用于反馈特定游戏文件或 Mod 资源在 ZeroIV 中无法解析、预览异常、或导出/导入失败的问题。
+        **请勿直接上传受版权保护的原版游戏文件。**
+
+        Use this template for specific game files or mod assets that fail to parse, preview, or round-trip in ZeroIV.
+        **Do NOT upload copyrighted vanilla game files.**
+
+  - type: input
+    id: version
+    attributes:
+      label: ZeroIV 版本 / ZeroIV Version
+      placeholder: "例如 / e.g. 0.1.9"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: gta_edition
+    attributes:
+      label: GTA V 版本 / GTA V Edition
+      options:
+        - GTA V Legacy (传承版)
+        - GTA V Enhanced (增强版 / Gen9)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: gen9_toggle
+    attributes:
+      label: 「Gen9 / Enhanced 资源布局」开关状态 / Gen9 Layout Toggle
+      description: 位于 设置 → Gen9 / Enhanced 资源布局 / Located in Settings
+      options:
+        - 未开启 / Disabled
+        - 已开启 / Enabled
+        - 不确定 / Not sure
+
+  - type: dropdown
+    id: asset_type
+    attributes:
+      label: 资源类型 / Asset Type
+      options:
+        - ".rpf 归档 / Archive"
+        - ".ytd 贴图字典 / Texture Dictionary"
+        - ".ydr / .ydd / .yft 模型 / Drawable & Fragment"
+        - ".ycd 动画字典 / Clip Dictionary"
+        - ".awc 音频容器 / Audio Wave Container"
+        - ".ymap / .ytyp / .ymt / .pso / .meta XML 或 Meta"
+        - ".gxt2 文本表 / Text Table"
+        - 其他 / Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: asset_source
+    attributes:
+      label: 资源来源 / Asset Source
+      options:
+        - 原版游戏文件 / Vanilla GTA V
+        - 第三方 Mod / Third-party Mod
+        - 自行制作或转换导出 / Custom or Converted
+    validations:
+      required: true
+
+  - type: input
+    id: asset_path
+    attributes:
+      label: 文件名或归档内路径 / File Name or Archive Path
+      placeholder: "例如 / e.g. update/x64/dlcpacks/mp2024_02/dlc.rpf/.../example.ytd"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: 异常表现与报错信息 / Error Details & Behavior
+      description: 请描述具体表现（例如打不开、模型破面、贴图颜色异常、XML 写回报错等）以及完整报错信息 / Describe the symptom and any error messages
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息 / Additional Context
+      description: 如为公开免费 Mod，可附上 Mod 名称或链接以便排查 / If this happens with a public free mod, you may share its name or link

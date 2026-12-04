@@ -1,0 +1,44 @@
+name: ✨ 功能建议 / Feature Request
+description: 提出新功能想法或现有功能的改进建议 / Suggest a new feature or an improvement to existing functionality
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: 关联模块 / Related Component
+      options:
+        - RPF 归档浏览与编辑 / RPF Explorer & Archive Editing
+        - 贴图浏览器与编辑 (.ytd) / Texture Browser & Editor
+        - 3D 模型预览与转换 (.ydr/.ydd/.yft) / 3D Model Viewer & Converter
+        - 音频容器 (.awc) / Audio Container Browser
+        - XML / Meta / 文本 / Hex 编辑器 / XML, Meta, Text & Hex Editor
+        - 加密密钥与游戏检测 / Encryption Keys & Game Detection
+        - ASI 加载器集成与调试控制台 / Mod Loader & Debug Console
+        - MCP 服务器 / MCP Server
+        - 界面与交互体验 / UI & UX
+        - 新功能或新格式支持 / New Feature or Format Support
+        - 其他 / Other
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 功能描述 / Feature Description
+      description: 清晰描述你希望新增或改进的功能 / Clearly describe the feature or improvement you would like
+    validations:
+      required: true
+
+  - type: textarea
+    id: use_case
+    attributes:
+      label: 使用场景 / Use Case
+      description: 这个功能能解决什么实际问题？在什么场景下会用到？ / What problem does this solve, and when would you use it?
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: 参考或补充说明 / References & Additional Context
+      description: 如有参考工具的交互方式、截图或文档说明，可在此补充 / Add any references, mockups, or screenshots here
