@@ -4,7 +4,7 @@
 This is the official public issue tracker for **ZeroIV**.
 
 - 🌐 官方网站 / Website: [https://zeroiv.org](https://zeroiv.org)
-- ⬇️ 下载中心 / Downloads: [https://zeroiv.org/download](https://zeroiv.org/download)
+- ⬇️ 下载中心 / Downloads: [https://zeroiv.org/download](https://zeroiv.org/en/download)
 - 🔌 游戏内 RPF 加载器 / In-game RPF Loader: [ZeroDream-CN/ZeroIV-Loader](https://github.com/ZeroDream-CN/ZeroIV-Loader) (`ZeroIV.asi`)
 
 ---
